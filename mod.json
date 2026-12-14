@@ -1,0 +1,10 @@
+{
+	"geode": "4.6.0",
+	"gd": "2.2074",
+	"version": "v1.0.0",
+	"id": "yourname.icon-painter",
+	"name": "Icon Painter",
+	"developer": "yourname",
+	"description": "Pixel-edit your current icon with a colored pen, bucket and eraser, then save it as a new icon in your My Icons page.",
+	"tags": ["customization", "interface"]
+}
